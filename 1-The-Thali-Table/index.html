@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DesiLicious · Option 3 — The Thali Table (editorial)</title>
+<meta name="description" content="Preview design option 3 for DesiLicious: an editorial, magazine-style site with an interactive thali composer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/core2.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="pv">PREVIEW · sample prices &amp; content · payments &amp; forms are simulated · <a href="../index.html">← back to the 3 selected versions</a></div>
+<header class="mast"><div class="mast__meta"><span id="date"></span><span>Solihull · Issue 01 · “The Weekday Table”</span></div>
+  <div class="mast__row"><a class="logo" href="#top">Desi<i>Licious</i></a><button class="bsk" id="open" aria-label="Open basket">Basket <b data-count>0</b></button></div>
+  <nav class="menu"><a href="#compose">Compose a thali</a><a href="#tiffin">Tiffin</a><a href="#menu">À La Carte</a><a href="#freezer">Freezer</a><a href="#feast">Catering</a><a href="#club">Taste Club</a><a href="#find">Find us</a></nav></header>
+
+<main id="top">
+<section class="cover"><div class="cover__ph"><div data-scene="hero"></div><span class="cap">Illustrative photograph — a traditional thali</span></div>
+  <div class="cover__tx"><p class="kick">Cover story</p><h1>Dinner the way <i>someone who loves you</i> would cook it.</h1><p class="dek">Home-style Indian cooking from Solihull — daily tiffin, weekday dinners, a freezer full of comfort, and spreads for the big days.</p>
+  <div class="cover__cta"><a class="x-btn" href="#compose">Compose your thali →</a><a class="x-btn ghost" href="#tiffin">See the tiffin menu</a></div><p class="cd" data-cd="alc"></p></div></section>
+
+<section class="strip3"><a href="#tiffin"><b>Tiffin</b><span>Save 10% weekly · 15% monthly</span></a><a href="#menu"><b>À La Carte</b><span>Min £30 · order by 7 PM</span></a><a href="#freezer"><b>Frozen</b><span>Min £50 · 2–3 days prep</span></a><a href="#feast"><b>Catering</b><span>Packages &amp; boxes</span></a></section>
+
+<section id="compose" class="sec"><div class="sec__h"><span class="no">01</span><h2>Compose<br>your thali</h2><p>Tap a bowl to fill it. Every bowl is a real dish from our à la carte menu — your thali goes into the basket as separate dishes (À La Carte minimum £30 applies).</p></div>
+  <div class="composer"><div class="plate" id="plate" aria-label="Thali plate"></div><div class="picker" id="picker"><p class="hint">← Choose a bowl to begin</p></div></div>
+  <div class="cbar" id="cbar"></div></section>
+
+<section id="tiffin" class="sec alt"><div class="sec__h"><span class="no">02</span><h2>The weekly<br>menu card</h2><p>Set the plan, then tick the days you’d like. Veg or non-veg on each. <span class="cd" data-cd="tiffin"></span></p></div>
+  <div class="tplan"><div class="seg" id="plan"><button data-p="daily">Daily</button><button data-p="weekly" class="on">Weekly · saves 10%</button><button data-p="monthly">Monthly · saves 15%</button></div></div>
+  <div class="mcard" id="mcard"></div><div class="tsum" id="tsum"></div></section>
+
+<section id="menu" class="sec"><div class="sec__h"><span class="no">03</span><h2>The recipe<br>cards</h2><p>Flip a card for the story, the spice level and the details. Order by 7 PM for next-day delivery.</p><p class="cd" data-cd="alc"></p></div>
+  <div class="filters" id="filters"></div><div class="rgrid" id="rgrid"></div></section>
+
+<section id="freezer" class="sec alt"><div class="sec__h"><span class="no">04</span><h2>Freezer<br>notes</h2><p>Single-portion tubs and packs. Minimum order £50; ready 2–3 days after ordering.</p><p class="cd" data-cd="frozen"></p></div>
+  <ol class="notes" id="notes"></ol><div class="fz" id="fz"></div><p style="text-align:center"><button class="x-btn ghost" id="ext">Outside our area? Send a delivery enquiry</button></p></section>
+
+<section id="feast" class="sec"><div class="sec__h"><span class="no">05</span><h2>Planning<br>a feast?</h2><p>Answer three quick questions and we’ll suggest a starting point.</p></div>
+  <div class="quiz" id="quiz"></div>
+  <h3 class="h3">Individual meal boxes</h3><div class="boxes" id="boxes"></div></section>
+
+<section id="club" class="sec alt club"><div class="sec__h"><span class="no">06</span><h2>The Taste<br>Club</h2><p>A short note each week with the menu, and a first-order treat. (Simulated sign-up — nothing is stored or sent. Offer wording is a placeholder for the client to confirm.)</p></div>
+  <form class="clubf" id="clubf" novalidate><div class="f"><label>Your name</label><input name="n" required></div><div class="f"><label>Email</label><input name="e" type="email" required></div><button class="x-btn">Join the club (simulated)</button></form></section>
+
+<section id="find" class="sec"><div class="sec__h"><span class="no">07</span><h2>Find us,<br>ask us</h2></div><div class="find"><div><div class="vph" data-scene="delivery"></div><p>Do we deliver to you?</p><div id="pcbox"></div><p class="x-note">Zones shown are sample settings, to be confirmed.</p><p class="cta"><a class="x-btn" id="wa" target="_blank" rel="noopener">WhatsApp</a><a class="x-btn ghost" id="tel">Call</a></p></div><div id="faq"></div></div></section>
+</main>
+<footer>© DesiLicious preview · Solihull, UK · Photographs are Wikimedia Commons stand-ins — <a href="#" data-credits>credits</a></footer>
+<div class="stick"><a id="swa" target="_blank" rel="noopener">WhatsApp</a><a id="stel">Call</a><button id="open2">Basket · <b data-count>0</b> · <b data-total>£0.00</b></button></div>
+<aside class="drawer" id="drawer"><div class="drawer__h"><h3>Your basket</h3><button id="close" aria-label="Close basket">×</button></div><div class="drawer__b" id="cartbox"></div></aside><div class="scrim" id="scrim"></div>
+<script src="shared/data.js"></script><script src="shared/photos.js"></script><script src="shared/app.js"></script><script src="shared/core2.js"></script><script src="main.js"></script><script>(function(){if(/\.zip/i.test(decodeURIComponent(location.href))){var d=document.createElement('div');d.style.cssText='position:fixed;inset:0;z-index:99999;background:#7a1f12;color:#fff;display:grid;place-items:center;padding:24px;text-align:center;font:600 1.1rem/1.5 system-ui,sans-serif';d.innerHTML='<div style="max-width:560px"><h1 style="margin:0 0 12px;font-size:1.8rem">Please extract the ZIP first</h1><p>You opened this page from inside the ZIP, so the other files are missing. Right-click the ZIP \u2192 <b>Extract All\u2026</b> \u2192 open the extracted folder \u2192 double-click <b>index.html</b>.</p></div>';document.body?document.body.appendChild(d):document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(d)})}})();</script></body></html>

@@ -1,0 +1,8 @@
+DesiLicious design options - how to open
+
+1. Right-click the ZIP file and choose "Extract All..." (do NOT open files from inside the ZIP window).
+2. Open the extracted folder.
+3. Double-click index.html (it opens in your browser) and pick a version.
+
+Keep all folders together - the pages share the 'shared' folder.
+Photos need an internet connection.
